@@ -7,7 +7,7 @@ goog.provide('Blockly.Blocks.new_block_collection');
 goog.require('Blockly.Blocks');
 Blockly.Blocks['my_new_block'] = {
   init: function() {
-    this.setColour(230);
+    this.setColour(230);//HSV hue value
     this.setTooltip("");
     this.setHelpUrl("");
   }
