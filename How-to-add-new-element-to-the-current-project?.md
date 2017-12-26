@@ -39,6 +39,6 @@ Within the &lt;xml&gt; tag, add:
   </category>
 ```
 
-Now open _index_debug.html_ with your favorate web browser, you can find the new block category on the left ToolBox. Click on the new category, you can drag the new block to the worksheet. After dragging, switch to the "mbed" page tag. You can find the code "Hello, this is my first new block!" is generated within the `main` function.
+Now open _index_debug.html_ with your favorate web browser, you can find the new block category on the left ToolBox. Click on the new category, you can drag the new block to the worksheet. After dragging, switch to the "mbed" page tag. Then you can find the code "Hello, this is my first new block!" is generated within the `main` function.
 
 Congratulations, you have made your first but important step towards adding new elements to the current project!
