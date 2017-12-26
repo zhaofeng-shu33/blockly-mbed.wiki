@@ -24,3 +24,17 @@ Blockly.mbed['my_new_block'] = function(block) {
   return "Hello, this is my first new block!\n"
 };
 ```
+3. Finally, add some codes to "./index_debug.html".
+
+Within the <head> tag, add:
+```HTML
+<script src="./blocks/new_block_collection.js"></script>
+<script src="./generators/mbed/new_block_collection.js"></script>
+```
+
+Within the <xml> tag, add:
+```XML
+  <category id="catNewBlock" name="NewBlock">
+    <block type="my_new_block"></block>
+  </category>
+```
