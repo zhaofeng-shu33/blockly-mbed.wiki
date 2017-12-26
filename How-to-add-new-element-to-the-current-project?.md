@@ -8,8 +8,8 @@ goog.require('Blockly.Blocks');
 Blockly.Blocks['my_new_block'] = {
   init: function() {
     this.setColour(230);
- this.setTooltip("");
- this.setHelpUrl("");
+    this.setTooltip("");
+    this.setHelpUrl("");
   }
 };
 ```
